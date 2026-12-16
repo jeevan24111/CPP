@@ -7,14 +7,15 @@ int main(){
 
 
 
-    int arr[]={12,11,12,23};
+    int arr[]={1,11,12,23};
     int index=0;
     int n=sizeof(arr)/sizeof(arr[0]);
-    int searchElement=12;
+    int searchElement=122;
     SearchInArray(arr,index,n,searchElement);
 }
 void SearchInArray(int arr[],int index,int n,int searchElement){
-    if(index>n){
+    if(index>=n){
+        cout<<"elemenet not found";
         return ;
     }
 
@@ -23,6 +24,6 @@ void SearchInArray(int arr[],int index,int n,int searchElement){
         cout<<"Element found at index: "<<index<<endl;
         return;
     }else{
-        SearchInArray(arr,index+1,n,searchElement);
+          SearchInArray(arr,index+1,n,searchElement);
     }
 }
