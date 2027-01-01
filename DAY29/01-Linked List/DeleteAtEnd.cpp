@@ -2,6 +2,6 @@
 using namespace std;
 int main(){
 
-    /*add element at front*/
+    /*DElete element at end*/
 
 }
