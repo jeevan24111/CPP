@@ -1,3 +1,18 @@
+
 *.exe
 *.pdf
+# C++ compiled files (Fedora Linux)
+*.o
+*.out
+a.out
+*.so
+*.a
+*.gch
+*.gch.gch
+
+# Build files
+build/
+bin/
+
+# Temporary Code Runner files
 tempCodeRunnerFile.cpp
