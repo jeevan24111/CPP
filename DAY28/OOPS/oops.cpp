@@ -30,6 +30,7 @@ int main(){
     */
 
     Student s1;
+    //object is created in stack 
     s1.age=20;
     s1.name="arjn";
 
@@ -40,10 +41,15 @@ int main(){
     cout<<endl<<s1.age;
 
     cout<<endl;
-    Customer c1;
+    Customer c1,c2;
     c1.name="jay";
     c1.accnNo=8867;
     c1.balance=0.2;
     c1.bank="SBI";
     cout<<"Customer name :"  <<c1.name<<"\n his bank name is :"<<c1.bank<< "\naccn number is: "<<c1.accnNo<<"\nbalanace is "<<c1.balance;
+
+    Vectoruse v1;
+    v1.age=20;
+    v1.name="hello";
+    cout<<v1.age<<endl<<v1.name;
 }
