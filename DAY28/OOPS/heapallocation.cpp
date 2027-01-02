@@ -24,6 +24,16 @@ int main(){
     Car *c1=new Car("red","ford",1999,232323.23);
     cout<<c1;
     //return the address of c1 object in heap
+    
+//  *c1.age=20;
+
+    cout<<(c1->brand);
+    cout<<endl<<(c1->color);
+    cout<<endl<<(c1->model);
+    cout<<endl<<(c1->price);
+
+    c1->brand="hello";
+    
     cout<<c1->brand<<endl;
     cout<<c1->color<<endl;
     cout<<c1->model<<endl;
